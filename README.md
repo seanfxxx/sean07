@@ -7,7 +7,7 @@
 <!-- HEADER BANNER
      Optional: generate a custom banner at https://capsule-render.vercel.app
      Then replace the URL below with your generated image link. -->
-![Header](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&text=[Your+Name]&fontColor=fff&fontSize=48)
+![Header](https://capsule-render.vercel.app/api?type=waving&height=300&color=gradient&section=header&reversal=true&text=Hi%21+I%27m+Alfred&textBg=false&fontSize=70&fontAlign=50&fontAlignY=50&rotate=0&strokeWidth=0&descSize=20&descAlign=50&descAlignY=60)
 
 <!-- INTRO — Write this like you're talking to a new friend. -->
 ### Hey there! I'm Alfred 👋
