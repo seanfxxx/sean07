@@ -10,12 +10,11 @@
 ![Header](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&text=[Your+Name]&fontColor=fff&fontSize=48)
 
 <!-- INTRO — Write this like you're talking to a new friend. -->
-### Hey there! I'm [Your Name] 👋
+### Hey there! I'm Alfred 👋
 
-> [A short quote or motto that represents you — or just delete this line]
 
-I'm a **[year]-year Computer Science student** at [University].
-I love turning ideas into code, especially when it involves [your interest].
+I'm a 1st-year Computer Science student at Angeles University Foundation.
+I love turning ideas into code, especially when it involves surprises.
 
 ---
 
